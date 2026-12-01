@@ -6,8 +6,8 @@ title: Reading list
 
 | #   | Paper                                                                                                        | Venue                | Status  |
 | --- | ------------------------------------------------------------------------------------------------------------ | -------------------- | ------- |
-| 1   | Dos and Don’ts of Machine Learning in Computer Security (Arp et al.)                                         | USENIX Security 2022 | Reading |
-| 2   | Outside the Closed World: On Using Machine Learning For Network Intrusion Detection (Sommer & Paxson)        | IEEE S&P 2010        | -       |
+| 1   | Dos and Don’ts of Machine Learning in Computer Security (Arp et al.)                                         | USENIX Security 2022 | Done    |
+| 2   | Outside the Closed World: On Using Machine Learning For Network Intrusion Detection (Sommer & Paxson)        | IEEE S&P 2010        | Reading |
 | 3   | TESSERACT: Eliminating Experimental Bias in Malware Classification across Space and Time (Pendlebury et al.) | USENIX Security 2019 | -       |
 | 4   | EMBER: An Open Dataset for Training Static PE Malware Machine Learning Models (Anderson & Roth)              | arXiv 2018           | -       |
 | 5   | Malware Detection by Eating a Whole EXE (Raff et al., "MalConv")                                             | AAAI workshop 2018   | -       |
